@@ -96,12 +96,13 @@ A SQL-based case study using MySQL to manage electric vehicle charging stations,
 ## 🖥️ Output  
 
 ### Query 1
-<img width="700" height="300" alt="01_customers_from_pune" src="https://github.com/user-attachments/assets/0c1391b6-b5e4-4dc1-839d-3aaa00214a17" />
+  <img width="700" height="300" alt="01_customers_from_pune" src="https://github.com/user-attachments/assets/0c1391b6-b5e4-4dc1-839d-3aaa00214a17" />
 
 ### Query  2
-<img width="700" height="300" alt="03_highest_customer_expenditure" src="https://github.com/user-attachments/assets/4a3ed2b5-0b46-4e5b-959c-2bea52b410b4" />
+  <img width="700" height="300" alt="03_highest_customer_expenditure" src="https://github.com/user-attachments/assets/4a3ed2b5-0b46-4e5b-959c-2bea52b410b4" />
 
-
+### Query 3
+  <img width="700" height="300" alt="CS1_Q02_display_charging_sessions_where_energy_consum" src="https://github.com/user-attachments/assets/5b9aa941-85e0-4dcc-a169-67813bf80112" />
 
 
 ## 📁 Project Structure
