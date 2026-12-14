@@ -149,9 +149,14 @@ The project can be extended with additional functionality, such as:
 - Customer login and registration.
 - Online payment integration.
 
+## ✅ Conclusion
+
+- This project was developed as part of a database case study to gain hands-on experience with MySQL and relational database management.
+- In this case study designed and implemented a relational database for an EV Charging Station Management System.
+- DDL commands (CREATE, ALTER, DROP) were used to build and change the structure, and DML commands (INSERT, UPDATE, DELETE) were used to manage the data.
+- Ten practical queries demonstrated filtering with WHERE, GROUP BY, aggregate functions (SUM, COUNT), INNER JOINs , HAVING, ranking with ORDER BY, LIMIT and OFFSET
+
 
 ## 👨‍💻 Author
 
 **Shivam Bhosale**
-
-This project was developed as part of a database case study to gain hands-on experience with MySQL and relational database management.
